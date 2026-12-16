@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как мы говорим в мессенджерах и почему это важно для карьеры</title>
+<meta name="description" content="Опрос 40 студентов и памятка: как написать преподавателю или рекрутеру, чтобы вам ответили.">
+<meta property="og:title" content="Как мы говорим в мессенджерах и почему это важно для карьеры">
+<meta property="og:description" content="Опрос 40 студентов и памятка: как написать преподавателю или рекрутеру, чтобы вам ответили.">
+<meta name="theme-color" content="#10312B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M9 4h14a7 7 0 0 1 7 7v17H9a7 7 0 0 1-7-7V11a7 7 0 0 1 7-7z' fill='%2310312B'/%3E%3Ccircle cx='10' cy='16' r='2.2' fill='%23BFE3AE'/%3E%3Ccircle cx='16' cy='16' r='2.2' fill='%23BFE3AE'/%3E%3Ccircle cx='22' cy='16' r='2.2' fill='%23BFE3AE'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400..700&family=Unbounded:wght@500..700&display=swap">
+<style>
+/* ---------- Цвета: светлая и тёмная тема ---------- */
+:root{
+  --bg:#F1F5EE; --band:#DDEBD5; --surface:#FCFDFA; --line:#B4C7BA;
+  --head:#10312B; --text:#33473F; --soft:#4A5F56;
+  --out:#BFE3AE; --out-text:#10312B;
+  --friends:#5F9B6E; --work:#10312B; --off:#C9D8CC; --bad:#A93711;
+  --deep:#10312B; --deep-text:#C9DBD2; --deep-head:#F1F5EE;
+}
+[data-theme="dark"]{
+  --bg:#0F211D; --band:#152D27; --surface:#1C3831; --line:#3A5A50;
+  --head:#F1F5EE; --text:#C9DBD2; --soft:#A3BAB0;
+  --out:#BFE3AE; --out-text:#10312B;
+  --friends:#4F8A6B; --work:#BFE3AE; --off:#33524A; --bad:#FFA07A;
+  --deep:#0A1815;
+}
+
+/* ---------- Основа ---------- */
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font:400 17px/1.55 'Golos Text',-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2{font-family:'Unbounded','Golos Text',Arial,sans-serif;font-weight:600;color:var(--head);text-wrap:balance}
+h1{font-size:clamp(26px,4vw,42px);line-height:1.18}
+h2{font-size:clamp(23px,3.2vw,34px);line-height:1.25;max-width:24em}
+h3{font-size:20px;line-height:1.35;font-weight:600;color:var(--head)}
+p{max-width:38em;text-wrap:pretty}
+section{padding:80px 0;scroll-margin-top:56px}
+.band{background:var(--band)}
+.lead{margin-top:16px;font-size:19px}
+.note{font-size:15px;color:var(--soft)}
+:focus-visible{outline:3px solid var(--friends);outline-offset:3px;border-radius:6px}
+
+/* ---------- Меню ---------- */
+nav{position:sticky;top:0;z-index:10;background:var(--deep)}
+.nav-in{max-width:1080px;margin:0 auto;padding:0 8px 0 10px;display:flex;align-items:center;gap:8px;height:56px}
+.nav-links{display:flex;flex:1;overflow-x:auto;scrollbar-width:none}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-links a{color:var(--deep-text);text-decoration:none;font-size:16px;padding:10px;white-space:nowrap}
+.nav-links a:hover{color:#fff}
+.nav-links a.active{color:#BFE3AE;font-weight:600}
+.theme{flex:none;width:44px;height:44px;border:0;border-radius:50%;background:none;color:#F1F5EE;cursor:pointer;display:grid;place-items:center}
+.theme:hover{background:rgba(255,255,255,.12)}
+.theme svg{width:22px;height:22px}
+
+/* ---------- Первый экран ---------- */
+header{background:var(--deep);color:var(--deep-text);padding:56px 0 64px}
+header h1{color:var(--deep-head)}
+.hero{display:grid;gap:48px}
+.hero .lead{color:var(--deep-text)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:24px;border:2px solid var(--head);background:var(--head);color:var(--bg);font:600 17px/1.2 'Golos Text',Arial,sans-serif;text-decoration:none;cursor:pointer}
+.btn.line{background:none;color:var(--head)}
+.btn:hover{opacity:.88}
+header .btn{background:#BFE3AE;border-color:#BFE3AE;color:#10312B}
+header .btn.line{background:none;border-color:#86B897;color:#F1F5EE}
+.authors{margin-top:56px;padding-top:24px;border-top:1px solid #3F6157;display:grid;gap:16px;font-size:16px}
+.authors b{color:var(--deep-head);font-weight:600}
+
+.chat{background:#1B4239;border-radius:24px;padding:20px;display:flex;flex-direction:column}
+.switch{display:grid;grid-template-columns:1fr 1fr;background:#0A241F;border-radius:22px;padding:4px}
+.switch button{min-height:44px;border:0;border-radius:20px;background:none;color:#C9DBD2;font:600 16px 'Golos Text',Arial,sans-serif;cursor:pointer}
+.switch button[aria-pressed="true"]{background:#F1F5EE;color:#10312B}
+.thread{min-height:268px;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-end;gap:8px;padding:20px 0 16px}
+.msg{background:var(--out);color:var(--out-text);border-radius:20px 20px 5px 20px;padding:10px 16px;max-width:92%;overflow-wrap:anywhere}
+.pop{animation:pop .28s ease-out both}
+@keyframes pop{from{opacity:0;transform:translateY(10px)}}
+.verdict{color:#F1F5EE;font-size:16px;min-height:3.1em}
+
+/* ---------- Кружки: один кружок = один студент ---------- */
+.pips{display:flex;flex-wrap:wrap;gap:6px}
+.pips i{width:16px;height:16px;border-radius:6px 6px 1px 6px;background:var(--off)}
+.pips i.on{background:var(--work)}
+.pips.warn i.on{background:var(--bad)}
+.pips.forty{width:214px}
+.num{font-family:'Unbounded','Golos Text',Arial,sans-serif;font-weight:600;font-size:clamp(34px,5vw,48px);line-height:1.1;color:var(--head)}
+
+.split{display:grid;gap:40px;margin-top:40px}
+.stat{display:grid;gap:14px;align-content:start}
+.key{display:flex;align-items:center;gap:10px;margin-top:32px}
+.courses .pips{gap:5px}
+.courses{display:grid;gap:10px;margin-top:16px}
+.courses div{display:grid;grid-template-columns:136px 1fr;align-items:center;gap:12px}
+
+/* ---------- График ---------- */
+.legend{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:28px}
+.legend span{display:flex;align-items:center;gap:10px}
+.legend span::before{content:"";width:18px;height:18px;border-radius:5px;background:var(--friends)}
+.legend span+span::before{background:var(--work)}
+.chart{margin-top:28px;display:grid;gap:26px}
+.habit{display:grid;gap:8px}
+.bar+.bar{margin-top:3px}
+.bar{display:flex;align-items:center;gap:10px;font-size:16px;line-height:1.2}
+.bar::before{content:"";height:20px;width:calc((100% - 72px)*var(--v)/100);background:var(--friends);border-radius:0 5px 5px 0}
+.bar.work::before{background:var(--work)}
+.bar.work{font-weight:600;color:var(--head)}
+
+/* ---------- Первое сообщение ---------- */
+.ways{margin-top:32px;border-top:1px solid var(--line)}
+.way{display:grid;gap:14px;padding:24px 0;border-bottom:1px solid var(--line)}
+.way .num{font-size:34px}
+.sample{display:inline-block;background:var(--surface);color:var(--head);border-radius:20px 20px 20px 5px;padding:10px 16px;margin-top:10px}
+
+/* ---------- Гипотеза ---------- */
+table{width:100%;border-collapse:collapse;margin-top:32px}
+th{text-align:left;font-weight:600;font-size:15px;color:var(--soft);padding:0 20px 12px 0;border-bottom:2px solid var(--head)}
+td{padding:20px 20px 20px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{width:27%}
+td:nth-child(2){font-weight:600;color:var(--head);white-space:nowrap}
+td.no{color:var(--bad)!important}
+
+/* ---------- Памятка ---------- */
+.maker{display:grid;gap:32px;margin-top:40px}
+.presets{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 24px}
+.presets .btn{min-height:44px;padding:8px 18px;font-size:16px}
+.field{display:block;margin-bottom:18px}
+.field span{display:block;font-weight:600;color:var(--head);margin-bottom:6px}
+.field input,.field textarea{width:100%;font:400 17px/1.45 'Golos Text',Arial,sans-serif;color:var(--head);background:var(--surface);border:1px solid var(--soft);border-radius:10px;padding:11px 14px;resize:vertical}
+.preview{background:var(--deep);border-radius:24px;padding:24px;align-self:start}
+[data-theme="dark"] .preview{border:1px solid var(--line)}
+.preview h3{color:#F1F5EE;margin-bottom:16px}
+.preview .msg{max-width:100%;white-space:pre-wrap}
+.hints{list-style:none;margin:18px 0;color:#F1F5EE;display:grid;gap:6px;font-size:16px}
+.preview .btn{background:#F1F5EE;border-color:#F1F5EE;color:#10312B}
+.preview .note{color:#A3BAB0;margin-top:14px}
+.memo{display:grid;gap:56px;margin-top:72px}
+.swaps{margin-top:16px}
+.swaps div{display:grid;gap:4px;padding:14px 0;border-top:1px solid var(--line)}
+.swaps dt{color:var(--bad)}
+.swaps dd{color:var(--head);font-weight:500}
+.checks{list-style:none;margin-top:16px}
+.checks label{display:flex;gap:14px;align-items:center;min-height:52px;padding:10px 0;border-top:1px solid var(--line);color:var(--head);cursor:pointer}
+.checks input{flex:none;width:24px;height:24px;accent-color:var(--friends);cursor:pointer}
+.status{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:16px;font-weight:600;color:var(--head)}
+.reset{border:0;background:none;color:var(--text);font:400 16px 'Golos Text',Arial,sans-serif;text-decoration:underline;min-height:44px;cursor:pointer}
+.pdf{margin-top:56px;display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center}
+
+/* ---------- Выводы, источники ---------- */
+.next{margin-top:48px}
+.next h3{margin-bottom:8px}
+.src{margin:28px 0 0 1.4em;display:grid;gap:14px;max-width:46em}
+.src li{padding-left:8px}
+footer{background:var(--deep);color:var(--deep-text);padding:32px 0;font-size:15px}
+
+@media(min-width:760px){
+  .split{grid-template-columns:1fr 1fr;gap:64px}
+  .split.three{grid-template-columns:repeat(3,1fr);gap:40px}
+  .habit{grid-template-columns:270px 1fr;align-items:center;gap:20px}
+  .way{grid-template-columns:72px 250px 1fr;align-items:center;gap:24px}
+  .maker{grid-template-columns:1fr 1fr;gap:56px}
+  .preview{position:sticky;top:80px}
+  .memo{grid-template-columns:1fr 1fr}
+  .authors{grid-template-columns:2fr 1fr;gap:40px}
+}
+@media(min-width:960px){
+  .hero{grid-template-columns:1.25fr 1fr;gap:64px;align-items:center}
+}
+@media(max-width:759px){
+  section{padding:60px 0}
+  header{padding:36px 0 48px}
+  thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  table,tbody,tr,td{display:block}
+  table{border-top:2px solid var(--head)}
+  tr{padding:18px 0;border-bottom:1px solid var(--line)}
+  td{padding:0;border:0}
+  td:first-child{width:auto;color:var(--soft)}
+  td:nth-child(2){font-size:20px;margin:2px 0 4px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pop{animation:none}}
+@media print{nav,.actions,.maker,.pdf,.reset,.switch{display:none}section{padding:24px 0}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+<script>
+// Тему ставим до отрисовки, чтобы страница не мигала
+try{document.documentElement.dataset.theme=localStorage.getItem('etiquette-theme')||'light'}catch(e){document.documentElement.dataset.theme='light'}
+</script>
+</head>
+<body>
+
+<nav aria-label="Разделы">
+  <div class="nav-in">
+    <div class="nav-links" id="navLinks">
+      <a href="#survey">Опрос</a>
+      <a href="#results">Результаты</a>
+      <a href="#hypothesis">Гипотеза</a>
+      <a href="#memo">Памятка</a>
+      <a href="#conclusions">Выводы</a>
+      <a href="#sources">Источники</a>
+    </div>
+    <button class="theme" id="themeBtn" type="button" aria-label="Сменить тему">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" fill="currentColor"/></svg>
+    </button>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <h1>Как мы говорим в&nbsp;мессенджерах и&nbsp;почему это&nbsp;важно для&nbsp;карьеры?</h1>
+        <p class="lead">Мы опросили 40 студентов, нашли привычки, которые мешают в&nbsp;деловой переписке, и&nbsp;сделали памятку: как написать преподавателю или рекрутеру.</p>
+        <div class="actions">
+          <a class="btn" href="#memo">Составить сообщение</a>
+          <a class="btn line" href="#results">Результаты опроса</a>
+        </div>
+      </div>
+      <div class="chat">
+        <div class="switch" role="group" aria-label="Пример сообщения рекрутеру">
+          <button type="button" id="wasBtn" aria-pressed="true">Было</button>
+          <button type="button" id="nowBtn" aria-pressed="false">Стало</button>
+        </div>
+        <div class="thread" id="thread" aria-live="polite">
+          <div class="msg">здравствуйте</div>
+          <div class="msg">я по поводу вакансии</div>
+          <div class="msg">ещё актуально?</div>
+          <div class="msg">???</div>
+        </div>
+        <p class="verdict" id="verdict">Четыре сообщения, но непонятно, кто пишет и о какой вакансии речь. Пример вымышлен.</p>
+      </div>
+    </div>
+    <div class="authors">
+      <p><b>Авторы, группа Э-ОБ26-СГЯ-пр-189 / ОПИ</b><br>Воропаев Максим, Гапон Олег, Лебедев Максим, Нестеров Данил, Юрьев Артемий</p>
+      <p><b>Проверила</b><br>Цховребова Белла Филушовна</p>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="survey">
+  <div class="wrap">
+    <h2>По переписке судят ещё до&nbsp;встречи</h2>
+    <p class="lead">Студенты пишут в мессенджерах рекрутерам и преподавателям. Речевые ошибки в такой переписке могут испортить первое впечатление. Мы проверили, какие дружеские привычки попадают в деловой чат.</p>
+    <p class="key"><span class="pips" aria-hidden="true"><i class="on"></i></span> Один значок на этой странице — один студент</p>
+    <div class="split">
+      <div class="stat">
+        <div class="num">25 из 40</div>
+        <div class="pips forty" data-n="25" data-of="40"></div>
+        <p>хотя бы раз писали работодателю или рекрутеру в мессенджере. Работают сейчас или работали раньше 27 человек.</p>
+      </div>
+      <div>
+        <h3>Кого мы спросили</h3>
+        <div class="courses">
+          <div><span>1 курс, 16</span><span class="pips" data-n="16"></span></div>
+          <div><span>2 курс, 8</span><span class="pips" data-n="8"></span></div>
+          <div><span>3 курс, 7</span><span class="pips" data-n="7"></span></div>
+          <div><span>4 курс, 6</span><span class="pips" data-n="6"></span></div>
+          <div><span>5 курс и маг., 3</span><span class="pips" data-n="3"></span></div>
+        </div>
+        <p class="note" style="margin-top:20px">Выборка небольшая, поэтому выводы относятся только к опрошенной группе.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="results" class="band">
+  <div class="wrap">
+    <h2>С преподавателями и рекрутерами пишут строже, но&nbsp;привычки остаются</h2>
+    <p class="lead">Доля студентов, которые ответили «часто» или «иногда».</p>
+    <div class="legend"><span>в переписке с друзьями</span><span>в деловой переписке</span></div>
+    <div class="chart">
+      <div class="habit"><h3>Дробят мысль на несколько сообщений</h3><div><div class="bar" style="--v:95">95&nbsp;%</div><div class="bar work" style="--v:47.5">47,5&nbsp;%</div></div></div>
+      <div class="habit"><h3>Добавляют эмодзи и стикеры</h3><div><div class="bar" style="--v:92.5">92,5&nbsp;%</div><div class="bar work" style="--v:42.5">42,5&nbsp;%</div></div></div>
+      <div class="habit"><h3>Используют сленг и сокращения</h3><div><div class="bar" style="--v:85">85&nbsp;%</div><div class="bar work" style="--v:30">30&nbsp;%</div></div></div>
+      <div class="habit"><h3>Пишут без приветствия</h3><div><div class="bar" style="--v:90">90&nbsp;%</div><div class="bar work" style="--v:25">25&nbsp;%</div></div></div>
+      <div class="habit"><h3>Шлют голосовые без предупреждения</h3><div><div class="bar" style="--v:80">80&nbsp;%</div><div class="bar work" style="--v:15">15&nbsp;%</div></div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>В&nbsp;первом сообщении 16&nbsp;из&nbsp;40 не&nbsp;представляются</h2>
+    <p class="lead">Так студенты начинают переписку с преподавателем или рекрутером.</p>
+    <div class="ways">
+      <div class="way"><div class="num">24</div><div class="pips" data-n="24"></div><div><h3>Здороваются, представляются и задают вопрос</h3><span class="sample">Добрый день! Это Иван Петров, группа 189. Когда можно сдать реферат?</span></div></div>
+      <div class="way"><div class="num">9</div><div class="pips warn" data-n="9"></div><div><h3>Здороваются, но не представляются</h3><span class="sample">Добрый день! Когда можно сдать реферат?</span></div></div>
+      <div class="way"><div class="num">4</div><div class="pips warn" data-n="4"></div><div><h3>Сразу задают вопрос</h3><span class="sample">Когда можно сдать реферат?</span></div></div>
+      <div class="way"><div class="num">3</div><div class="pips warn" data-n="3"></div><div><h3>Только здороваются и ждут ответа</h3><span class="sample">Здравствуйте</span></div></div>
+    </div>
+    <p class="note" style="margin-top:16px">Примеры сообщений придумали мы.</p>
+
+    <h2 style="margin-top:88px">Кто часто пишет неформально, того чаще не&nbsp;понимают</h2>
+    <p class="lead">Сколько студентов были неправильно поняты или не получили ответа.</p>
+    <div class="split">
+      <div class="stat"><div class="num" style="color:var(--bad)">11 из 14</div><div class="pips warn" data-n="11" data-of="14"></div><p>среди тех, кто часто переносит в деловой чат хотя бы одну дружескую привычку</p></div>
+      <div class="stat"><div class="num">8 из 26</div><div class="pips" data-n="8" data-of="26"></div><p>среди остальных. Это связь, а не доказанная причина: группы маленькие</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="hypothesis" class="band">
+  <div class="wrap">
+    <h2>Гипотеза подтвердилась частично</h2>
+    <p class="lead">Мы предполагали, что большинство студентов не разграничивают дружеский и рабочий стиль, потому что не знают правил цифрового этикета.</p>
+    <table>
+      <thead><tr><th>Часть гипотезы</th><th>Итог</th><th>Что показал опрос</th></tr></thead>
+      <tbody>
+        <tr><td>Большинство не разграничивают стили</td><td class="no">Не подтвердилась</td><td>39 из 40 пишут в деловом чате менее неформально, чем друзьям</td></tr>
+        <tr><td>Причина в незнании правил</td><td>Отчасти</td><td>Полное первое сообщение пишут 21&nbsp;из&nbsp;31 знакомых с правилами и 3&nbsp;из&nbsp;9 незнакомых. С другими привычками связи не видно</td></tr>
+        <tr><td>Ошибки мешают общению</td><td>Косвенно</td><td>С непониманием столкнулись 11 из 14 против 8 из 26</td></tr>
+        <tr><td>Соблюдение правил помогает</td><td>Не проверялась</td><td>Нужен разбор реальных обезличенных переписок</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="memo">
+  <div class="wrap">
+    <h2>Памятка: составьте первое сообщение</h2>
+    <p class="lead">Приветствие, представление, вопрос и срок, если он есть. Заполните поля, и сообщение соберётся само.</p>
+    <div class="maker">
+      <form id="maker" autocomplete="off">
+        <h3>Кому пишете?</h3>
+        <div class="presets">
+          <button class="btn line" type="button" data-preset="teacher">Преподавателю</button>
+          <button class="btn line" type="button" data-preset="hr">Рекрутеру</button>
+        </div>
+        <label class="field"><span>Имя адресата</span><input id="fName" type="text"></label>
+        <label class="field"><span>Кто вы</span><input id="fWho" type="text"></label>
+        <label class="field"><span>Вопрос целиком</span><textarea id="fAsk" rows="3"></textarea></label>
+        <label class="field"><span>Когда нужен ответ, если это важно</span><input id="fWhen" type="text" placeholder="до пятницы"></label>
+      </form>
+      <div class="preview">
+        <h3>Ваше сообщение</h3>
+        <div class="msg" id="result"></div>
+        <ul class="hints" id="hints" aria-live="polite"></ul>
+        <button class="btn" type="button" id="copyBtn">Скопировать</button>
+        <p class="note">Текст остаётся в вашем браузере, мы его не сохраняем.</p>
+      </div>
+    </div>
+
+    <div class="memo">
+      <div>
+        <h3>Пять замен</h3>
+        <dl class="swaps">
+          <div><dt>«Здравствуйте» и ждать ответа</dt><dd>Приветствие и вопрос в одном сообщении</dd></div>
+          <div><dt>«сделал» / «куда кидать» / «???»</dt><dd>«Я выполнил задание 3. Куда отправить?»</dd></div>
+          <div><dt>«ок, спс»</dt><dd>«Спасибо, понятно. Пришлю до пятницы»</dd></div>
+          <div><dt>Голосовое на три минуты</dt><dd>«Удобно ли Вам прослушать голосовое?»</dd></div>
+          <div><dt>«Доброго времени суток»</dt><dd>«Добрый день» или «Здравствуйте»</dd></div>
+        </dl>
+      </div>
+      <div>
+        <h3>Проверка перед отправкой</h3>
+        <ul class="checks" id="checks">
+          <li><label><input type="checkbox">Есть приветствие и имя адресата</label></li>
+          <li><label><input type="checkbox">Понятно, кто пишет и что нужно</label></li>
+          <li><label><input type="checkbox">Вся мысль в одном сообщении</label></li>
+          <li><label><input type="checkbox">Нет сленга и лишних эмодзи</label></li>
+          <li><label><input type="checkbox">Несрочное отправляю в рабочее время</label></li>
+          <li><label><input type="checkbox">Проверены ошибки и вложения</label></li>
+        </ul>
+        <div class="status"><span id="status" aria-live="polite">Отмечено 0 из 6</span><button class="reset" type="button" id="resetBtn" hidden>Сбросить</button></div>
+      </div>
+    </div>
+    <div class="pdf"><a class="btn" href="pamyatka.pdf" download>Скачать памятку в PDF</a><span>Одна страница A4, можно распечатать или переслать.</span></div>
+  </div>
+</section>
+
+<section id="conclusions" class="band">
+  <div class="wrap">
+    <h2>Студенты различают стили, но не&nbsp;всегда применяют это на&nbsp;практике</h2>
+    <div class="split three">
+      <div class="stat"><div class="num">39 из 40</div><div class="pips forty" data-n="39" data-of="40"></div><p>пишут в деловом чате строже, чем друзьям</p></div>
+      <div class="stat"><div class="num">33 из 40</div><div class="pips forty" data-n="33" data-of="40"></div><p>сохраняют хотя бы одну дружескую привычку</p></div>
+      <div class="stat"><div class="num">16 из 40</div><div class="pips forty" data-n="16" data-of="40"></div><p>не представляются в первом сообщении</p></div>
+    </div>
+    <div class="next"><h3>Что дальше</h3><p>Разобрать реальные обезличенные переписки, уточнить классификацию ошибок и проверить памятку на студентах.</p></div>
+  </div>
+</section>
+
+<section id="sources">
+  <div class="wrap">
+    <h2>Источники</h2>
+    <ol class="src">
+      <li>Ильяхов М., Сарычева Л. Новые правила деловой переписки. — М.: Альпина Паблишер, 2019. — 240&nbsp;с.</li>
+      <li>Лукинова О. Цифровой этикет. Как не бесить друг друга в интернете. — М.: Эксмо, 2020. — 240&nbsp;с.</li>
+      <li>Кронгауз М. А. Самоучитель олбанского. — М.: АСТ, 2013. — 416&nbsp;с.</li>
+      <li>Горошко Е. И. Современная интернет-коммуникация: структура и основные параметры // Интернет-коммуникация как новая речевая формация: коллективная монография. — М.: Флинта; Наука, 2012. — С.&nbsp;9–52.</li>
+      <li>Результаты анонимного анкетирования 40 студентов.</li>
+    </ol>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">Проектно-исследовательская работа по направлению «Слово в языке, культуре и жизни»</div></footer>
+
+<script>
+const $ = id => document.getElementById(id);
+
+// Тема с запоминанием
+$('themeBtn').addEventListener('click', () => {
+  const t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  document.documentElement.dataset.theme = t;
+  try { localStorage.setItem('etiquette-theme', t); } catch (e) {}
+});
+
+// Значки: data-n закрашено, data-of всего
+document.querySelectorAll('.pips[data-n]').forEach(el => {
+  const n = +el.dataset.n, of = +(el.dataset.of || n);
+  el.innerHTML = Array.from({ length: of }, (_, i) => i < n ? '<i class="on"></i>' : '<i></i>').join('');
+  el.setAttribute('role', 'img');
+  el.setAttribute('aria-label', el.dataset.of ? n + ' из ' + of : String(n));
+});
+
+// Пример «Было / Стало»
+const demo = {
+  was: { m: ['здравствуйте', 'я по поводу вакансии', 'ещё актуально?', '???'], v: 'Четыре сообщения, но непонятно, кто пишет и о какой вакансии речь. Пример вымышлен.' },
+  now: { m: ['Добрый день, Мария! Меня зовут Иван Петров, я студент второго курса. Пишу по вакансии стажёра-аналитика. Подскажите, пожалуйста, набор ещё открыт?'], v: 'Одно сообщение, и на него можно сразу ответить. Пример вымышлен.' }
+};
+function show(k) {
+  $('wasBtn').setAttribute('aria-pressed', k === 'was');
+  $('nowBtn').setAttribute('aria-pressed', k === 'now');
+  $('thread').replaceChildren(...demo[k].m.map((t, i) => {
+    const d = document.createElement('div');
+    d.className = 'msg pop'; d.style.animationDelay = i * 0.12 + 's'; d.textContent = t;
+    return d;
+  }));
+  $('verdict').textContent = demo[k].v;
+}
+$('wasBtn').addEventListener('click', () => show('was'));
+$('nowBtn').addEventListener('click', () => show('now'));
+
+// Активный пункт меню
+const links = [...document.querySelectorAll('#navLinks a')];
+const targets = links.map(a => document.querySelector(a.getAttribute('href')));
+let lastActive = null;
+function markNav() {
+  let cur = -1;
+  targets.forEach((s, i) => { if (s.getBoundingClientRect().top <= 120) cur = i; });
+  if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) cur = links.length - 1;
+  if (cur === lastActive) return;
+  lastActive = cur;
+  links.forEach((a, i) => a.classList.toggle('active', i === cur));
+  const box = $('navLinks');
+  if (cur >= 0) box.scrollTo({ left: links[cur].offsetLeft - box.offsetLeft - 40, behavior: 'smooth' });
+}
+addEventListener('scroll', markNav, { passive: true });
+markNav();
+
+// Конструктор сообщения
+const presets = {
+  teacher: ['Анна Сергеевна', 'Иван Петров, группа 189', 'Подскажите, пожалуйста, до какого числа можно сдать реферат?', 'до пятницы'],
+  hr: ['Мария', 'Иван Петров, студент второго курса', 'Пишу по вакансии стажёра-аналитика. Подскажите, пожалуйста, набор ещё открыт?', '']
+};
+const fields = ['fName', 'fWho', 'fAsk', 'fWhen'].map($);
+const end = s => /[.!?…]$/.test(s) ? s : s + '.';
+const slang = /(^|[^а-яё])(спс|плиз|плз|пж|пжл|пжлст|ку|прив|норм|чё|че|щас|ща|хз|кидать|скинуть|инфа|ок)(?![а-яё])/i;
+
+function build() {
+  const [name, who, ask, when] = fields.map(f => f.value.trim().replace(/\s+/g, ' '));
+  const text = [name ? 'Добрый день, ' + name + '!' : 'Добрый день!', who && 'Это ' + end(who), ask && end(ask),
+    when && 'Если удобно, ответьте, пожалуйста, ' + end(when)].filter(Boolean).join(' ');
+  $('result').textContent = text;
+  const all = [name, who, ask, when].join(' '), tips = [];
+  if (!name) tips.push('Добавьте имя адресата.');
+  if (!who) tips.push('Представьтесь: непонятно, кто пишет.');
+  if (!ask) tips.push('Напишите вопрос целиком.');
+  const s = all.match(slang);
+  if (s) tips.push('Замените разговорное слово «' + s[2] + '».');
+  if (/[?!]{2,}/.test(all)) tips.push('Хватит одного знака в конце.');
+  if (/\p{Extended_Pictographic}/u.test(all)) tips.push('Подумайте, нужен ли здесь эмодзи.');
+  if (/[А-ЯЁ]{5,}/.test(all)) tips.push('Не пишите слова заглавными буквами.');
+  $('hints').replaceChildren(...(tips.length ? tips : ['Всё на месте. Перечитайте и отправляйте.']).map(t => {
+    const li = document.createElement('li'); li.textContent = t; return li;
+  }));
+}
+function preset(k) {
+  fields.forEach((f, i) => f.value = presets[k][i]);
+  build();
+}
+document.querySelectorAll('[data-preset]').forEach(b => b.addEventListener('click', () => preset(b.dataset.preset)));
+$('maker').addEventListener('input', build);
+$('maker').addEventListener('submit', e => e.preventDefault());
+preset('teacher');
+
+$('copyBtn').addEventListener('click', async () => {
+  let ok = true;
+  try { await navigator.clipboard.writeText($('result').textContent); }
+  catch (e) {
+    const r = document.createRange(); r.selectNodeContents($('result'));
+    const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
+    ok = document.execCommand('copy');
+  }
+  $('copyBtn').textContent = ok ? 'Скопировано' : 'Выделите текст и скопируйте';
+  setTimeout(() => $('copyBtn').textContent = 'Скопировать', 2000);
+});
+
+// Чек-лист
+const boxes = [...document.querySelectorAll('#checks input')];
+function upd() {
+  const n = boxes.filter(b => b.checked).length;
+  $('status').textContent = n === boxes.length ? 'Все 6 пунктов готовы, можно отправлять' : 'Отмечено ' + n + ' из ' + boxes.length;
+  $('resetBtn').hidden = n === 0;
+}
+boxes.forEach(b => b.addEventListener('change', upd));
+$('resetBtn').addEventListener('click', () => { boxes.forEach(b => b.checked = false); upd(); boxes[0].focus(); });
+upd();
+</script>
+</body>
+</html>
